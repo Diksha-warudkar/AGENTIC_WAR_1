@@ -11,6 +11,10 @@ import pandas as pd
 import os
 from dotenv import load_dotenv
 
+load_dotenv()  # This will load environment variables from .env in your local environment
+API_KEY = os.getenv("API_KEY") or st.secrets["API_KEY"]
+
+
 # -----------------------------
 # Streamlit Config
 # -----------------------------
