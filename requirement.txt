@@ -1,0 +1,6 @@
+streamlit
+pydub
+Pillow
+openai-whisper
+python-dotenv
+
